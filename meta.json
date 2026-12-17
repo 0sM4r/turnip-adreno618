@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "Turnip A618 26.3.2",
+  "description": "Mesa Turnip (KGSL) para Adreno 618 / Moto G9 Plus",
+  "author": "build proprio",
+  "packageVersion": "1",
+  "vendor": "Mesa",
+  "driverVersion": "Vulkan 1.3",
+  "minApi": 28,
+  "libraryName": "vulkan.freedreno.so"
+}
