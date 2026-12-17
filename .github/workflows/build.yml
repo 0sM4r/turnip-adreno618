@@ -1,0 +1,19 @@
+name: Turnip A618
+on: workflow_dispatch
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dependencias
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y glslang-tools flex bison pkg-config ninja-build
+          pipx install meson
+          pipx inject meson mako pyyaml packaging
+      - name: Compilar
+        run: bash build_turnip.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: turnip-a618
+          path: out/*.zip
